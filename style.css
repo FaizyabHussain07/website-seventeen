@@ -1,0 +1,280 @@
+:root {
+    --primary-blue: #48dbfb;
+    /* Sky Blue */
+    --dark-blue: #0abde3;
+    /* Darker Blue */
+    --soft-brown: #8d6e63;
+    /* Soft Brown/Cocoa */
+    --dark-brown: #5d4037;
+    --text-dark: #2d3436;
+    --light-bg: #fdfbf7;
+    /* Warm off-white */
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    color: var(--text-dark);
+    background-color: var(--white);
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: 'Fredoka', sans-serif;
+    /* Friendly Rounded Font */
+    color: var(--dark-brown);
+}
+
+/* Utility Classes */
+.text-blue {
+    color: var(--dark-blue) !important;
+}
+
+.bg-blue {
+    background-color: var(--primary-blue) !important;
+    color: var(--dark-brown);
+}
+
+.text-brown {
+    color: var(--soft-brown) !important;
+}
+
+.section-padding {
+    padding: 90px 0;
+}
+
+/* Rounded Elements for Friendly Look */
+.rounded-card {
+    border-radius: 20px;
+}
+
+.rounded-btn {
+    border-radius: 50px;
+}
+
+/* Buttons */
+.btn-pet {
+    background-color: var(--primary-blue);
+    color: var(--dark-brown);
+    padding: 12px 35px;
+    font-weight: 800;
+    border-radius: 50px;
+    border: 2px solid var(--primary-blue);
+    transition: all 0.3s ease;
+}
+
+.btn-pet:hover {
+    background-color: white;
+    color: var(--dark-blue);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(72, 219, 251, 0.4);
+}
+
+.btn-outline-pet {
+    background: transparent;
+    color: var(--soft-brown);
+    border: 2px solid var(--soft-brown);
+    padding: 10px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-outline-pet:hover {
+    background: var(--soft-brown);
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    background-color: white;
+    padding: 15px 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.8rem;
+    color: var(--dark-blue) !important;
+    font-weight: 700;
+}
+
+.navbar-brand i {
+    color: var(--soft-brown);
+}
+
+.nav-link {
+    color: var(--text-dark) !important;
+    font-weight: 700;
+    margin: 0 10px;
+    font-size: 1.05rem;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--primary-blue) !important;
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: var(--light-bg);
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-blob {
+    position: absolute;
+    top: -50px;
+    right: -100px;
+    width: 600px;
+    height: 600px;
+    background-color: #e0f7fa;
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.hero-img {
+    border-radius: 30px;
+    position: relative;
+    z-index: 1;
+    box-shadow: 20px 20px 0 var(--primary-blue);
+}
+
+/* Service Cards */
+.service-card {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 20px;
+    border: 2px solid #f0f0f0;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    border-color: var(--primary-blue);
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(72, 219, 251, 0.2);
+}
+
+.service-icon-box {
+    width: 80px;
+    height: 80px;
+    background: #e0f7fa;
+    color: var(--dark-blue);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin: 0 auto 20px;
+}
+
+.service-card:hover .service-icon-box {
+    background: var(--primary-blue);
+    color: white;
+}
+
+/* Stats */
+.stats-section {
+    background-color: var(--soft-brown);
+    color: white;
+    border-radius: 30px;
+    margin: 50px auto;
+}
+
+.stat-item h2 {
+    color: var(--primary-blue);
+    font-size: 2.5rem;
+}
+
+/* Gallery */
+.gallery-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.gallery-img:hover {
+    transform: scale(1.05);
+}
+
+/* Vet Team */
+.vet-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.vet-card:hover {
+    transform: translateY(-5px);
+}
+
+.vet-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.vet-info {
+    padding: 20px;
+}
+
+/* Booking Form */
+.booking-section {
+    background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=1469&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+}
+
+.booking-box {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid var(--primary-blue);
+}
+
+.form-control,
+.form-select {
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: var(--primary-blue);
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark-brown);
+    color: #eee;
+    padding-top: 70px;
+}
+
+footer h5 {
+    color: var(--primary-blue);
+    margin-bottom: 20px;
+}
+
+footer a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: var(--primary-blue);
+    padding-left: 5px;
+}
